@@ -18,12 +18,12 @@ A reusable component that displays:
 - Passes props correctly
 
 ## 🔗 Links
-- **GitHub Repository:**
-- **Live Website:**
+- **GitHub Repository:**  
+- **Live Website:**  
 
 ## 🚀 Run Locally
 ```bash
-git clone <your-repo-url>
-cd book-library
+git clone   https://github.com/MohammadAsheel/book-library.git
+cd book library web
 npm install
 npm run dev
